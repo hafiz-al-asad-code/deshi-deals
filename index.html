@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deshi Deals</title>
+  <!-- daisy UI cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <!-- tailwind css cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <header>
+    <!-- logo section -->
+    <div class="flex justify-center gap-[9px] py-[14px] shadow mb-9">
+      <img src="./assets/logo.png" alt="" class="w-[78px]">
+      <div>
+        <h1 class="text-[#E71580] text-5xl">Deshi <span class="font-bold">Deals</span></h1>
+        <p class="text-xl text-[#797075]">Cheap Price , Best Quality</p>
+      </div>
+    </div>
+  </header>
+  <main class="bg-[#f8f8f8] mb-9">
+    <!-- products and cart container -->
+    <h1 class="text-[40px] font-semibold w-11/12 mx-auto mb-[39px]">Kitchenware</h1>
+    <section class="w-11/12 mx-auto grid grid-cols-12 gap-[50px] p-2">
+      <!-- products section -->
+      <section class="col-span-9">
+        <!-- Kitchenware products -->
+        <div>
+          <div class="grid grid-cols-3 gap-6">
+            <!-- first card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/kitchen-1.png" alt="Shoes" class="mx-auto"/>
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">K. Accessories</h2>
+                <p class="text-xl text-[#11111180] mb-2">39.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-1" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To
+                    Cart</button>
+                </div>
+              </div>
+            </div>
+            <!-- second card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/kitchen-2.png" alt="Shoes" class="mx-auto" />
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">K. Accessories</h2>
+                <p class="text-xl text-[#11111180] mb-2">25.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-2" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To
+                    Cart</button>
+                </div>
+              </div>
+            </div>
+            <!-- third card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/kitchen-3.png" alt="Shoes" class="mx-auto" />
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">Home Cooker</h2>
+                <p class="text-xl text-[#11111180] mb-2">49.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-3" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To
+                    Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Sportswear products -->
+        <div class="mt-[60px]">
+          <h1 class="text-[40px] font-semibold mb-[39px]">Sportswear</h1>
+          <div class="grid grid-cols-3 gap-6">
+            <!-- first card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/sports-1.png" alt="Shoes" class="mx-auto" />
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">Sports Back Cap</h2>
+                <p class="text-xl text-[#11111180] mb-2">49.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-4" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+            <!-- second card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/sports-2.png" alt="Shoes" class="mx-auto" />
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">Full Jersey Set</h2>
+                <p class="text-xl text-[#11111180] mb-2">69.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-5" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+            <!-- third card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/sports-3.png" alt="Shoes" class="mx-auto" />
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">Sports cates</h2>
+                <p class="text-xl text-[#11111180] mb-2">159.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-6" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Furniture products -->
+        <div class="mt-[60px]">
+          <h1 class="text-[40px] font-semibold mb-[39px]">Furniture</h1>
+          <div class="grid grid-cols-3 gap-6">
+            <!-- first card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/furniture-1.png" alt="Shoes" class="mx-auto" />
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">Single Relax Chair</h2>
+                <p class="text-xl text-[#11111180] mb-2">185.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-7" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+            <!-- second card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/furniture-2.png" alt="Shoes" class="mx-auto" />
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">Children play</h2>
+                <p class="text-xl text-[#11111180] mb-2">299.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-8" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+            <!-- third card -->
+            <div class="card bg-base-100 shadow-sm p-5">
+              <figure class="bg-[#1111110d] py-[32px] rounded-xl h-[200px]">
+                <img src="./assets/furniture-3.png" alt="Shoes" class="mx-auto" />
+              </figure>
+              <div class="items-center text-center mt-[22px]">
+                <span>⭐⭐⭐⭐⭐</span>
+                <h2 class="text-xl font-semibold my-2">Flexible Sofa</h2>
+                <p class="text-xl text-[#11111180] mb-2">339.00 TK</p>
+                <div class="card-actions">
+                  <button id="cart-btn-9" class="add-cart-btn btn btn-primary mx-auto w-full bg-[#e527b2] border-none py-6">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- cart section -->
+      <section class="col-span-3">
+        <!-- coupon -->
+        <div class="bg-white py-6 px-[29px] rounded-lg">
+          <p class="text-2xl font-medium">Have coupon?</p>
+          <div class="join mt-3">
+            <div>
+              <label class="input join-item">
+                <input type="text" placeholder="Coupon code" class="border-gray-500" />
+              </label>
+            </div>
+            <button class="btn join-item bg-[#e527b2] border-none text-white">Apply</button>
+          </div>
+        </div>
+        <!-- cart cards and price details container -->
+        <div class="mt-11 rounded-lg pt-[33px] px-[29px] bg-white">
+          <!-- all cards -->
+          <div id="all-cards-parent" class="mb-[27px]">
+            <!-- first card -->
+            <!-- <div class="flex justify-between items-center bg-[#f4f1f1] py-[10px] px-4 rounded-[13px] mb-[27px]">
+              <img src="./assets/kitchen-1.png" alt="" class="w-[80px]">
+              <div>
+                <h1 class="text-xl font-semibold mb-[18px]">K. Accessories</h1>
+                <p class="text-xl text-[#a9a7a7]">39.00 TK</p>
+              </div>
+            </div> -->
+            <!-- second card -->
+            <!-- <div class="flex items-center bg-[#f4f1f1] py-[10px] px-4 rounded-[13px]">
+              <img src="./assets/kitchen-1.png" alt="">
+              <div>
+                <h1 class="text-xl font-semibold">K. Accessories</h1>
+                <p class="text-xl text-[#a9a7a7]">39.00 TK</p>
+              </div>
+            </div> -->
+            <!-- third card -->
+            <!-- <div class="flex items-center bg-[#f4f1f1] py-[10px] px-4 rounded-[13px]">
+              <img src="./assets/kitchen-1.png" alt="">
+              <div>
+                <h1 class="text-xl font-semibold">K. Accessories</h1>
+                <p class="text-xl text-[#a9a7a7]">39.00 TK</p>
+              </div>
+            </div> -->
+          </div>
+
+          <!-- price details -->
+          <div class="border-t border-b border-[#11111126] py-5">
+            <h3 class="text-2xl font-medium">Total price: <span id="total-price" class="text-[#a9a7a7]">0</span><span
+                class="text-[#a9a7a7]">TK</span></h3>
+            <!-- <h3 class="my-[12px] text-2xl font-medium">Discount : <span class="text-[#a9a7a7]">51.40TK</span></h3> -->
+            <!-- <h3 class="text-2xl font-medium">Total: <span class="text-[#a9a7a7]">205.60 TK</span></h3> -->
+            <h3 class="text-2xl font-medium">Total Quantity: <span id="total-quantity" class="text-[#a9a7a7]">0</span></h3>
+          </div>
+
+          <button class="btn bg-[#e527b2] text-white text-xl font-semibold w-full rounded-lg mt-6 py-6">Make
+            Purchase</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+
+  <!-- script -->
+  <script src="./js/index.js"></script>
+</body>
+
+</html>
